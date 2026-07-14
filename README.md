@@ -66,9 +66,6 @@ I’m passionate about **AI** and always looking for new technologies to learn. 
 
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=kaushikghorai&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true)
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=kaushikghorai&hide_title=true&hide_rank=true&show_icons=true&include_all_commits=true&count_private=false&disable_animations=true&theme=dark&locale=en&hide_border=true)
-
-![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=kaushikghorai&locale=en&hide_title=true&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=true)
 
 ---
 <div id="connect-with-me"></div>
