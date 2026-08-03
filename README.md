@@ -16,7 +16,7 @@ I’m a **3rd Year BTech IT** student with a passion for **Artificial Intelligen
 
 ## 👨‍💻 **About Me**
 
-> **🎓 Education**: 2nd Year BTech in Information Technology  
+> **🎓 Education**: 3rd Year BTech in Information Technology  
 > **🌍 Location**: India  
 > **💻 Profession**: Aspiring AI Engineer  
 > **🧠 Interests**: Artificial Intelligence, Machine Learning, Problem Solving, Web Development, Linux  
