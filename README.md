@@ -7,7 +7,7 @@
 ---
 
 ### 🚀 **Welcome to My GitHub Profile!**
-I’m a **2nd Year BTech IT** student with a passion for **Artificial Intelligence** (AI) and exploring the world of technology. My goal is to become an **AI Engineer** and contribute to building intelligent systems that solve real-world problems. I’m actively learning, solving problems, and experimenting with various tech stacks to enhance my skills.
+I’m a **3rd Year BTech IT** student with a passion for **Artificial Intelligence** (AI) and exploring the world of technology. My goal is to become an **AI Engineer** and contribute to building intelligent systems that solve real-world problems. I’m actively learning, solving problems, and experimenting with various tech stacks to enhance my skills.
 
 ---
 
