@@ -7,7 +7,7 @@
 ---
 
 ### 🚀 **Welcome to My GitHub Profile!**
-I’m a **3rd Year BTech IT** student with a passion for **Artificial Intelligence** (AI) and exploring the world of technology. My goal is to become an **AI Engineer** and contribute to building intelligent systems that solve real-world problems. I’m actively learning, solving problems, and experimenting with various tech stacks to enhance my skills.
+I’m a **3rd Year BTech IT** student with a passion for **Developing Softwares** and exploring the world of technology. My goal is to become an **Software Engineer** and contribute to building intelligent systems that solve real-world problems. I’m actively learning, solving problems, and experimenting with various tech stacks to enhance my skills.
 
 ---
 
@@ -18,16 +18,16 @@ I’m a **3rd Year BTech IT** student with a passion for **Artificial Intelligen
 
 > **🎓 Education**: 3rd Year BTech in Information Technology  
 > **🌍 Location**: India  
-> **💻 Profession**: Aspiring AI Engineer  
-> **🧠 Interests**: Artificial Intelligence, Machine Learning, Problem Solving, Web Development, Linux  
+> **💻 Profession**: Software Engineer
+> **🧠 Interests**: Scalable solution, Competitive programming, Software architecture
 
 ---
 <div id="technologies-i-know"></div>
 
 ## 🔧 Technologies I Know:
 
-   - **Languages**: C (Certified), JAVA, Python, SQL, HTML, CSS, JavaScript, PHP 
-   - **Databases**: MySQL, MariaDB 
+   - **Languages**: C, JAVA, Kotlin, Dart, Python, SQL 
+   - **Tech Stack**: Jetpack Compose, Spring Boot, Firebase, Flutter
    - **Linux**: Basic Linux commands and operations
 
 ---
@@ -35,17 +35,15 @@ I’m a **3rd Year BTech IT** student with a passion for **Artificial Intelligen
 
 ## 🚀 **My Tech Journey**
 
-I’m passionate about **AI** and always looking for new technologies to learn. I’ve been exploring **data structures**, **algorithms**, and **machine learning models**. Here's a glimpse of my tech journey so far:
+I’m passionate about **Complex Softwares** and always looking for new technologies to learn. I’ve been exploring **blockchain**, **quantum computing**, and **machine learning models**. Here's a glimpse of my tech journey so far:
 
-- **C** (with certification)  
-- **Python**, **SQL**, **HTML**, **CSS**, **JavaScript**, **PHP** (Self-learned, no certification)  
+- **C**, **Java**, **Kotlin**, **Dart** **Python**, **SQL**, 
 - **Linux**: Basic knowledge of terminal commands and system operations  
 - **Problem Solving**: Actively solving coding challenges on **HackerRank** and **LeetCode**
 
 ### **Focus Areas**:
-- **AI/ML**: Building machine learning models and AI solutions using **Python** libraries like **TensorFlow**, **Keras**, and **scikit-learn**.  
-- **Web Development**: Building web applications with **HTML**, **CSS**, **JS**, and **PHP**.  
-- **Linux**: Exploring Linux system administration and command-line operations.
+- **App Development**: Building android apps with **Jetpack Compose**, **Rest API** and **Firebase**.
+- **Software Development**: Building scalable softwares using **Spring Boot**. 
 
 ---
 <div id="what-i-do"></div>
@@ -53,8 +51,8 @@ I’m passionate about **AI** and always looking for new technologies to learn. 
 ## 💡 **What I Do**
 
 - **Problem Solving**: I enjoy solving problems on **HackerRank** and **LeetCode** to improve my algorithm and data structure skills.  
-- **AI & Machine Learning**: I’m working on AI projects and experimenting with **Python** for developing intelligent models.  
-- **Web Development**: Creating dynamic, interactive web applications using **HTML**, **CSS**, **JavaScript**, and **PHP**.  
+- **App Development**: I convert Figma prototypes into user usable product with mvvm architecture.
+- **Software Development**: Creating scalable and secured software for apps and webs to use.
 - **Linux**: Exploring basic Linux commands and shell scripting for a deeper understanding of system-level programming.
 
 ---
@@ -78,8 +76,6 @@ Let's collaborate, share ideas, and explore exciting tech innovations! You can c
   <a href="https://www.instagram.com/thekaushikghorai" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="37" height="25" alt="instagram logo"  />@thekaushikghorai
   </a><br></div><br>
-   🚀 Unlock your coding potential! Follow me on <b>Instagram</b> to code smarter together! 💻✨
-  
    <br><div>
   <a href="https://www.linkedin.com/in/kaushikghorai/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="25" alt="linkedin logo"  />Kaushik Ghorai
