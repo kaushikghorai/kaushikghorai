@@ -7,7 +7,7 @@
 ---
 
 ### 🚀 **Welcome to My GitHub Profile!**
-I’m a **3rd Year BTech IT** student with a passion for **Developing Softwares** and exploring the world of technology. My goal is to become an **Software Engineer** and contribute to building intelligent systems that solve real-world problems. I’m actively learning, solving problems, and experimenting with various tech stacks to enhance my skills.
+I’m a **3rd Year B.Tech IT** student with a passion for building software and exploring modern technology. My goal is to become a **Software Engineer** and contribute to developing intelligent systems that solve real-world problems. I’m actively learning, solving challenges, and experimenting with various tech stacks to sharpen my skills.
 
 ---
 
@@ -16,44 +16,40 @@ I’m a **3rd Year BTech IT** student with a passion for **Developing Softwares*
 
 ## 👨‍💻 **About Me**
 
-> **🎓 Education**: 3rd Year BTech in Information Technology  
+> **🎓 Education**: 3rd Year B.Tech in Information Technology  
 > **🌍 Location**: India  
-> **💻 Profession**: Software Engineer
-> **🧠 Interests**: Scalable solution, Competitive programming, Software architecture
+> **💻 Profession**: Aspiring Software Engineer / Developer  
+> **🧠 Interests**: Scalable Systems, Competitive Programming, Software Architecture
 
 ---
 <div id="technologies-i-know"></div>
 
 ## 🔧 Technologies I Know:
 
-   - **Languages**: C, JAVA, Kotlin, Dart, Python, SQL 
-   - **Tech Stack**: Jetpack Compose, Spring Boot, Firebase, Flutter
-   - **Linux**: Basic Linux commands and operations
+   - **Languages**: C, Java, Kotlin, Dart, Python, SQL  
+   - **Tech Stack**: Jetpack Compose, Spring Boot, Firebase, Flutter, REST APIs
+   - **Tools & OS**: Git, GitHub, Linux (Terminal & Shell Scripting)
 
 ---
 <div id="my-tech-journey"></div>
 
 ## 🚀 **My Tech Journey**
 
-I’m passionate about **Complex Softwares** and always looking for new technologies to learn. I’ve been exploring **blockchain**, **quantum computing**, and **machine learning models**. Here's a glimpse of my tech journey so far:
-
-- **C**, **Java**, **Kotlin**, **Dart** **Python**, **SQL**, 
-- **Linux**: Basic knowledge of terminal commands and system operations  
-- **Problem Solving**: Actively solving coding challenges on **HackerRank** and **LeetCode**
+I’m passionate about building complex software and always eager to learn new technologies. Alongside core software engineering, I explore fields like **blockchain**, **quantum computing**, and **machine learning**. 
 
 ### **Focus Areas**:
-- **App Development**: Building android apps with **Jetpack Compose**, **Rest API** and **Firebase**.
-- **Software Development**: Building scalable softwares using **Spring Boot**. 
+- **App Development**: Building robust, responsive Android applications using **Jetpack Compose** and **Firebase**.
+- **Software Development**: Building scalable and secure backend architectures using **Spring Boot**.  
 
 ---
 <div id="what-i-do"></div>
 
 ## 💡 **What I Do**
 
-- **Problem Solving**: I enjoy solving problems on **HackerRank** and **LeetCode** to improve my algorithm and data structure skills.  
-- **App Development**: I convert Figma prototypes into user usable product with mvvm architecture.
-- **Software Development**: Creating scalable and secured software for apps and webs to use.
-- **Linux**: Exploring basic Linux commands and shell scripting for a deeper understanding of system-level programming.
+- **Problem Solving**: I enjoy solving coding challenges on **HackerRank** and **LeetCode** to strengthen my algorithms and data structures foundation.  
+- **App Development**: I translate Figma prototypes into polished, functional mobile applications using clean MVVM architecture.
+- **Software Development**: I create secure, scalable backend services and APIs for web and mobile platforms.
+- **Linux & Systems**: I explore terminal commands and shell scripting to gain a deeper understanding of system-level operations.
 
 ---
 <div id="my-github-stats"></div>
@@ -75,8 +71,8 @@ Let's collaborate, share ideas, and explore exciting tech innovations! You can c
 <div align="left">
   <a href="https://www.instagram.com/thekaushikghorai" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="37" height="25" alt="instagram logo"  />@thekaushikghorai
-  </a><br></div><br>
-   <br><div>
+  </a><br></div>
+   <div>
   <a href="https://www.linkedin.com/in/kaushikghorai/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="37" height="25" alt="linkedin logo"  />Kaushik Ghorai
   </a><br>
